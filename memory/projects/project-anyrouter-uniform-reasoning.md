@@ -9,8 +9,8 @@ aliases: [anyrouter-uniform-reasoning, anyrouter-reasoning-ticket]
 related: ["[[project-anyrouter]]", "[[project-anyrouter-openai-compat]]", "[[project-anyrouter-catalog-one-id]]"]
 sources: ["https://anyrouter.dev/api/v1/models?all=1", "https://docs.anyrouter.dev/api-reference/models", "https://docs.anyrouter.dev/api-reference/chat-completions", "https://docs.anyrouter.dev/api-reference/presets", "https://docs.anyrouter.dev/features/models-catalog"]
 created: 2026-09-27
-updated: 2026-09-27
-timestamp: 2026-09-27T13:10:00Z
+updated: 2026-11-08
+timestamp: 2026-11-08T00:00:00Z
 ---
 
 Open ticket for [[project-anyrouter]], measured on the full catalog
@@ -151,10 +151,11 @@ GitHub repo, issues disabled here), so this note is the ticket of record. Ask
 full-fidelity per-model data; until then publish the route's measured set,
 cite the measurement in the entry, drop every `toggle` and `budget_tokens`,
 and use `none` as the off position, and only where it reproduces. Shipped that way
-in the models.dev catalog (PR anomalyco/models.dev#8023, merged after the
-automated review came back clean): per-model ladders, no toggles, no cost tiers
+in the models.dev catalog (PR anomalyco/models.dev#8023 — closed as stale 2026-10-28, superseded by #13070, open): per-model ladders, no toggles, no cost tiers
 (this API publishes flat rates), no per-token price for the `anyrouter/*`
 presets because they bill the route they resolve, and `[]` for the five entries
 where nothing could be verified — `m3`, `kimi-k2.6`, `grok-build-0.1`,
-`hermes`, `latest`. See
+`hermes`, `latest`. Repo moved to `schema = 2` in 2026-11; provider files now
+publish `[capabilities].reasoning` and bare `reasoning = { supported = true }`
+is required on no-control entries to keep the v1 compatibility view green. See
 [[project-anyrouter-openai-compat]].
