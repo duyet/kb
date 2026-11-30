@@ -40,6 +40,7 @@ Scope: **public, generic, durable** facts only. No secrets, hosts, or internal c
 - [Keep router files tiny](memory/feedback/feedback-docs-router-tiny.md) — CLAUDE.md/AGENTS.md = short stable rules + pointers, not architecture dumps
 - [Logic change → update related tests](memory/feedback/feedback-logic-change-update-tests.md) — Co-update tests in the same change; never wait for CI
 - [Never auto-merge release-please PRs](memory/feedback/feedback-never-auto-merge-release-please.md) — Leave release-please and changeset version PRs for human merge
+- [Subagent orchestration convention](memory/feedback/feedback-subagent-orchestration.md) — Main thread orchestrates; independent work runs in async subagents
 - [Herdr children — offload, merge, then remove](memory/feedback/feedback-herdr-children-merge-clean.md) — Offload implementation to parallel Herdr children, squash-merge, then remove the worktree
 - [Verify UI work in a real browser](memory/feedback/feedback-verify-ui-in-browser.md) — Measure the rendered page; class-collision, UA-default, and hit-area bugs hide from review and green tests
 - [pstack verification is infra](memory/feedback/feedback-pstack-verification.md) — Project-local verify skill + CLI lever + Feature Map; cloud agents, not worktrees
@@ -73,6 +74,7 @@ Scope: **public, generic, durable** facts only. No secrets, hosts, or internal c
 
 ## Project
 - [AnyRouter](memory/projects/project-anyrouter.md) — Universal multi-provider LLM API gateway at anyrouter.dev
+- [AnyRouter iOS TestFlight is a v0.1 tag](memory/projects/project-anyrouter-ios-testflight.md) — AnyRouterHQ/AnyRouterApp uploads TestFlight only from v0.1.* tags cut by release-please
 - [CodexBar declined the AnyRouter provider](memory/projects/project-anyrouter-codexbar-declined.md) — Endorsement block, not code; named operator is the one real gate
 - [AnyRouter CLI is a native Rust binary](memory/projects/project-anyrouter-cli-native.md) — curl | bash install; `anyr claude --model owner/model`
 - [AnyRouter OS](memory/projects/project-anyrouter-os.md) — Browser OS workshop — repo duyet/anyrouter-os; file bugs on duyet/anyrouter with [os] prefix
@@ -177,6 +179,7 @@ Scope: **public, generic, durable** facts only. No secrets, hosts, or internal c
 - [forwardAuth must preserve status](memory/topics/cloudflare/tech-forwardauth-preserve-status.md) — Error pages middleware can rewrite 302 challenges into 401/500 and break OAuth
 - [Hermes custom_providers](memory/topics/llm-agents/tech-hermes-custom-provider.md) — Register custom OpenAI-compatible providers by name, base_url, model
 - [Hermes steer mode](memory/topics/llm-agents/tech-hermes-steer-mode.md) — While busy, new user messages can adjust the current task instead of being ignored
+- [Hermes VPS backup and restore](memory/topics/llm-agents/tech-hermes-vps-backup-restore.md) — Daily encrypted restic backup of the Hermes home and this knowledge base
 - [Note frontmatter standard](memory/topics/standards/tech-note-frontmatter.md) — Required top-level fields for every concept note
 - [npx scoped package bin name](memory/topics/npm/tech-npx-scoped-package-bin.md) — npx @scope/name looks up a bin named after the last path segment
 - [OG meta must be prerendered](memory/topics/web/tech-og-meta-in-prerender.md) — Social crawlers need Open Graph tags in static HTML, not only client head
@@ -192,6 +195,7 @@ Scope: **public, generic, durable** facts only. No secrets, hosts, or internal c
 - [RAG metadata key drift](memory/topics/llm-agents/tech-rag-metadata-key-drift.md) — Inconsistent metadata keys break filters between ingest and query
 - [RAG: TOC docs pollute retrieval](memory/topics/llm-agents/tech-rag-toc-pollution.md) — Table-of-contents pages rank well but answer poorly — filter or downweight
 - [release-please basics](memory/topics/ci/tech-release-please-basics.md) — Standing release PR + CHANGELOG; merge tags and publishes
+- [always-bump-patch stays on one patch line](memory/topics/ci/tech-release-please-always-patch.md) — versioning always-bump-patch makes feat and breaking changes bump patch only
 - [Semantic design tokens](memory/topics/web/tech-flat-design-semantic-tokens.md) — Use semantic tokens (bg-card, foreground) not ad-hoc color utilities
 - [shadcn/ui base components](memory/topics/web/tech-shadcn-base.md) — shadcn + CVA + slot pattern as default React component base
 - [Single-source env config](memory/topics/workflow/tech-single-source-env.md) — One committed non-secret env file feeds client build and server runtime

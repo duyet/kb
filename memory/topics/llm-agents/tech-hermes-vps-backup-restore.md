@@ -20,4 +20,4 @@ timestamp: 2026-10-11T18:55:00Z
 - Commands: `hermes-backup [run|init|snapshots|check|list]`, `hermes-restore [id|latest] [--files-only]`.
 - Restore keeps the old state as `~/.hermes.before-restore-*`; DBs are copied from `var/backups/hermes-stage/db`.
 - New machine: install restic + Hermes, copy `/etc/hermes-backup/env` (password from the password manager), run `hermes-restore latest`.
-- Losing RESTIC_PASSWORD = backups unrecoverable.
+- Losing the restic password makes the backups unrecoverable.
