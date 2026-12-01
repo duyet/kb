@@ -6,13 +6,13 @@ type: project
 category: web
 tags: [project, duyet, web]
 related: ["[[user-duyet-infra-cloudflare]]", "[[user-duyet-web-presence]]"]
-sources: ["https://scaleofuniverse.duyet.net"]
+sources: ["https://scaleofuniverse.duyet.net", "https://github.com/duyet/scaleofuniverse"]
 created: 2026-12-01
 updated: 2026-12-01
-timestamp: 2026-12-01T13:20:00Z
+timestamp: 2026-12-01T13:30:00Z
 ---
 
-https://scaleofuniverse.duyet.net — static canvas site (no build). Source stays in its own project, not [[project-monorepo]].
+https://scaleofuniverse.duyet.net — static canvas site (no build). Source is [duyet/scaleofuniverse](https://github.com/duyet/scaleofuniverse), not [[project-monorepo]].
 
 Cloudflare Pages project `duyet-scaleofuniverse`, production branch `main`. Hostname is a proxied CNAME to `duyet-scaleofuniverse.pages.dev`.
 

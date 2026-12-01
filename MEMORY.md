@@ -112,7 +112,7 @@ Scope: **public, generic, durable** facts only. No secrets, hosts, or internal c
 - [KB site front-end](memory/projects/project-kb-site.md) — kb.duyet.net renders the shared-brain notes; apps/kb/kb mounts ~/kb
 - [Lessons — chmonitor on homelab k3s](memory/projects/homelab/lessons-chmonitor-homelab-deploy.md) — dash vs full homelab; image chmonitor org; no CH readonly profile; dedicated SELECT user + proxy auth
 - [LLM Timeline](memory/projects/project-llm-timeline.md) — Public SSG timeline of LLM models at llm-timeline.duyet.net
-- [Scale of the Universe](memory/projects/project-scaleofuniverse.md) — Static length scale from the Planck length to 10^27 m at scaleofuniverse.duyet.net
+- [Scale of the Universe](memory/projects/project-scaleofuniverse.md) — Static length scale at scaleofuniverse.duyet.net; source duyet/scaleofuniverse
 - [Open Managed Agents (OMA)](memory/projects/project-open-managed-agents.md) — OSS self-hostable Managed Agents API — CF Workers/DO or Docker
 - [oma Console Monitor tab](memory/projects/project-oma-console-monitor.md) — AgentDetail health strip + Monitor tab is the live agent.status heartbeat feed
 - [oma Console Analytics](memory/projects/project-oma-console-analytics.md) — Console /analytics charts cross-agent spend, token mix by kind, and declared delegation
