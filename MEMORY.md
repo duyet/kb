@@ -83,6 +83,8 @@ Scope: **public, generic, durable** facts only. No secrets, hosts, or internal c
 - [One AnyRouter listing id per model](memory/projects/project-anyrouter-catalog-one-id.md) — Catalog id is owner/model; host SKUs (date, vision-exp, fast, casing) are upstream names or aliases
 - [Unlist broken AnyRouter models](memory/projects/project-anyrouter-unlist-broken-models.md) — Disable or unlist a broken model from /models and the catalog; do not delete history
 - [AnyRouter OpenAI-compatible API](memory/projects/project-anyrouter-openai-compat.md) — OpenAI-shaped clients; text and embeddings only — image/video generation is gone
+- [Email a vendor before a platform upstream](memory/projects/project-anyrouter-upstream-auth-email.md) — One short email asking written permission for BYOK, platform, and not the pool
+- [Ask a vendor for a platform-key discount](memory/projects/project-anyrouter-platform-discount-email.md) — Partner rate or credit trial on our key only, after written permission, no invented percent
 - [AnyRouter should unify reasoning effort](memory/projects/project-anyrouter-uniform-reasoning.md) — Ticket: gateway forwards reasoning_effort unvalidated, upstreams disagree (openrouter-pool 7 rungs vs huggingface-pool 3); only low/high is safe everywhere
 - [AnyWorker local agent + GUI](memory/projects/project-anyworker-local-agent.md) — Product path: Python agent server plus React GUI; web is separate marketing app
 - [chmonitor](memory/projects/project-clickhouse-monitoring.md) — Open-source ClickHouse operational advisor — monitoring + AI recommendations
@@ -110,6 +112,7 @@ Scope: **public, generic, durable** facts only. No secrets, hosts, or internal c
 - [KB site front-end](memory/projects/project-kb-site.md) — kb.duyet.net renders the shared-brain notes; apps/kb/kb mounts ~/kb
 - [Lessons — chmonitor on homelab k3s](memory/projects/homelab/lessons-chmonitor-homelab-deploy.md) — dash vs full homelab; image chmonitor org; no CH readonly profile; dedicated SELECT user + proxy auth
 - [LLM Timeline](memory/projects/project-llm-timeline.md) — Public SSG timeline of LLM models at llm-timeline.duyet.net
+- [Scale of the Universe](memory/projects/project-scaleofuniverse.md) — Static length scale from the Planck length to 10^27 m at scaleofuniverse.duyet.net
 - [Open Managed Agents (OMA)](memory/projects/project-open-managed-agents.md) — OSS self-hostable Managed Agents API — CF Workers/DO or Docker
 - [oma Console Monitor tab](memory/projects/project-oma-console-monitor.md) — AgentDetail health strip + Monitor tab is the live agent.status heartbeat feed
 - [oma Console Analytics](memory/projects/project-oma-console-analytics.md) — Console /analytics charts cross-agent spend, token mix by kind, and declared delegation
