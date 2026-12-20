@@ -7,8 +7,8 @@ category: portfolio
 tags: [user, duyet, projects]
 related: ["[[project-clickhouse-monitoring]]", "[[project-anyrouter]]", "[[project-anyrouter-os]]", "[[project-agentstate]]", "[[project-anyworker]]", "[[user-duyet-homelab]]"]
 created: 2026-08-10
-updated: 2026-08-18
-timestamp: 2026-08-18T12:00:00Z
+updated: 2026-12-20
+timestamp: 2026-12-20T10:50:00Z
 ---
 
 Duyet builds **many products in parallel** (not single-app focus). Confirm repo before large edits ([[feedback-disambiguate-repo]]).
@@ -17,6 +17,7 @@ Duyet builds **many products in parallel** (not single-app focus). Confirm repo 
 |------|---------|--------|
 | ClickHouse | [[project-clickhouse-monitoring]] | chmonitor.dev · dash.chmonitor.dev · github.com/chmonitor/chmonitor |
 | LLM gateway | [[project-anyrouter]] | anyrouter.dev · dash.anyrouter.dev · docs.anyrouter.dev |
+| AI news digest | [[project-aidr-cf-cli]] | aidr.today |
 | AnyRouter OS | [[project-anyrouter-os]] | os.anyrouter.dev |
 | Agent fleet state | [[project-agentstate]] | agentstate.app · github.com/duyet/agentstate |
 | Local agent | [[project-anyworker]] | anyworker.dev · github.com/duyet/anyworker |
